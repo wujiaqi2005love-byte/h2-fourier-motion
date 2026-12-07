@@ -66,7 +66,7 @@ The reconstruction optimizer sees every target point in the segment. In the pict
 <a id="quick-start"></a>
 ## Quick start
 
-Python 3.13 and CPU PyTorch were used for verification. Create a virtual environment with **python -m venv .venv** and activate it with **.\.venv\Scripts\Activate.ps1** on Windows PowerShell or **source .venv/bin/activate** on Linux/macOS.
+Python 3.13 and CPU PyTorch were used for verification. Create a virtual environment with **python -m venv .venv** and activate it with `.\.venv\Scripts\Activate.ps1` on Windows PowerShell or `source .venv/bin/activate` on Linux/macOS.
 
 ~~~shell
 python -m pip install torch --index-url https://download.pytorch.org/whl/cpu
